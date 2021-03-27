@@ -8,7 +8,7 @@ La idea de este blog es generar tutoriales de instalación, programación. Adema
 En este apartado encontraran guiás de instalación de distintos software y tutoriales de Linux Mint.
 
 ### Instalación
-* ¿Como instalar Linux Mint y particionar tu disco?
+* [¿Como instalar Linux Mint y particionar tu disco?](https://github.com/smunozudp/blog/wiki/Instalacion-Linux-Mint)
 * ¿Como crear un ejecutable de un programa con icono?
 * ¿Como instalar IDEs de Jetbrains (Intellij, PhpStorm, PyCharm, etc...)
 * ¿Como instalar Docker?
