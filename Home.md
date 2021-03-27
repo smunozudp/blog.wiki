@@ -1,0 +1,26 @@
+Bienvenido a mi wiki
+
+## La idea
+
+La idea de este blog es generar tutoriales de instalación, programación. Ademas de guardar links o información que considero importante.
+
+## Linux - Mint
+En este apartado encontraran guiás de instalación de distintos software y tutoriales de Linux Mint.
+
+### Instalación
+* ¿Como instalar Linux Mint y particionar tu disco?
+* ¿Como crear un ejecutable de un programa con icono?
+* ¿Como instalar IDEs de Jetbrains (Intellij, PhpStorm, PyCharm, etc...)
+* ¿Como instalar Docker?
+* ¿Como instalar kubernetes?
+
+### Guiás
+[TODO] en preparación
+
+## Dockers
+
+## Kubernetes
+
+
+
+
