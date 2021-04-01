@@ -17,6 +17,10 @@ En este apartado encontraran guiás de instalación de distintos software y tuto
 ### Guiás
 [TODO] en preparación
 
+## Aprendiendo MongoDB
+Estas son mis anotaciones y ejercicios de lo que he aprendido de MongoDB.
+*¿Que es MongoDB?
+
 ## Dockers
 
 ## Kubernetes
