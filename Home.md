@@ -28,5 +28,5 @@ Estas son mis anotaciones y ejercicios de lo que he aprendido de MongoDB.
 ## Robotica
 ### Matematica
 * [Coding Mathematics](https://www.youtube.com/channel/UCF6F8LdCSWlRwQm_hfA2bcQ)
-
+* [Kinematics](https://www.youtube.com/user/asodemann3/featured)
 
