@@ -21,6 +21,12 @@ En este apartado encontraran guiás de instalación de distintos software y tuto
 Estas son mis anotaciones y ejercicios de lo que he aprendido de MongoDB.
 *¿Que es MongoDB?
 
+## Aprendiendo React (Hook y Mern)
+
+## Aprendiendo React Native
+
+## Aprendiendo Expo
+
 ## Dockers
 
 ## Kubernetes
